@@ -6,6 +6,8 @@
     * Character Table (name/race info about character)
     * Equipment Table (items like armor and weapons)
     * Class Table (vocation chosen at each character level)
+    * Subraces, Spells, Cantrips, Effects, and Feats are planned for future iterations
+
 
 ### Generate and Share
 
