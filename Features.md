@@ -1,4 +1,4 @@
-### Create, Read, Update, Delete
+### Create, Read, Update, and Delete
 
 * Builds (name)
     * Ability Table (all ability stats)
