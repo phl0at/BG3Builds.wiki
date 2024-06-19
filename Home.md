@@ -1,6 +1,6 @@
 # Welcome to BG3Builds!
 
-## [Feature List ](Coming Soon...)
+## [Feature List ](https://github.com/phl0at/BG3Builds/wiki/Features)
 Check out all the cool features of BG3Builds!
 
 ## [Database Schema ](https://github.com/phl0at/BG3Builds/wiki/Database-Schema)
