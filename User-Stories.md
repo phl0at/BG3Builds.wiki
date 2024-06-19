@@ -1,6 +1,3 @@
-
-# User Stories
-
 ## Create a User
 
   * Unregistered users can create new accounts by clicking the Sign Up button.
