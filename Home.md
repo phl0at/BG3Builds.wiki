@@ -1,6 +1,6 @@
 # Welcome to BG3Builds!
 
-## 📝[Feature List ](https://github.com/phl0at/BG3Builds/wiki/Features-List)
+## 📝[Feature List ](Coming Soon...)
 Explore the extensive list of features essential for our outstanding minimum viable product, designed to deliver an exceptional user experience.
 
 ## 💡[Database Schema ](https://github.com/phl0at/BG3Builds/wiki/Database-Schema)
