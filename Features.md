@@ -12,7 +12,7 @@
 ### Generate and Share
 
 * Build import/export codes
-    * Codes are agnostic of which build it came from in the DB, so they can be imported even when the build it was exported from is deleted!
+    * Codes are agnostic of which build they come from, so they can be imported even when the build it was exported from is deleted!
 
 ### Calculate and Plan
 
