@@ -1,5 +1,3 @@
-## 💡Feature List 
-
 ### Create, Read, Update, Delete
 
 * Builds (name)
