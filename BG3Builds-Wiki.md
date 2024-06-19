@@ -1,13 +1,13 @@
 # Welcome to BG3Builds!
 
 ## 📝[Feature List ](Coming Soon...)
-Explore the extensive list of features essential for our outstanding minimum viable product, designed to deliver an exceptional user experience.
+Check out all the cool features of BG3Builds!
 
 ## 💡[Database Schema ](https://github.com/phl0at/BG3Builds/wiki/Database-Schema)
-Dive into the comprehensive schema of our robust PostgreSQL database, the core structure supporting all of HyperComm's operations.
+Squint your eyes and it almost looks like a spider!
 
 ## 📚[User Stories ](https://github.com/phl0at/BG3Builds/wiki/User-Stories)
-Engage with detailed user stories that vividly outline each feature's development journey, complete with specific acceptance criteria to ensure quality.
+A detailed list of how users can interact with the website and each feature!
 
 ## 🔗 [API Docs](https://github.com/phl0at/BG3Builds/wiki/API-Docs)
-Navigate through our carefully crafted API routes, providing JSON data to ensure smooth and efficient communication between the frontend and backend
+I hope your mouse's scroll wheel works...
