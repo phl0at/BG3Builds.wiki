@@ -2,17 +2,17 @@
 
 ### Create, Read, Update, Delete
 
-* Builds
-* Ability Table
-* Proficiency Table
-* Character Table
-* Equipment Table
-* Class Table
+* Builds (name)
+    * Ability Table (all ability stats)
+    * Proficiency Table (bonuses to skills)
+    * Character Table (name/race info about character)
+    * Equipment Table (items like armor and weapons)
+    * Class Table (vocation chosen at each character level)
 
 ### Generate and Share
 
 * Build import/export codes
-   * Codes are agnostic of which build it came from in the DB, so they can be imported even when the build it was exported from is deleted!
+    * Codes are agnostic of which build it came from in the DB, so they can be imported even when the build it was exported from is deleted!
 
 ### Calculate and Plan
 
