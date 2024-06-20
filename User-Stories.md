@@ -9,7 +9,7 @@
 * Continuing on past the landing page will display the create a build page
 
     * Users can login, sign up, or demo features with the demo account - the buttons for these actions will be along the bottom right in the user bar
-    * If a user choses not to log in, they can complete a build, generate a build code for a completed build (feature not complete), and calculate damage based on a completed build's modifiers (feature not complete). However, they cannot save the build for future use unless they log in
+    * If a user choses not to log in, they can complete a build, generate a build code (feature not complete), and calculate damage based on a build's modifiers (feature not complete). However, they cannot save the build for future use unless they log in
 
 * Successfully creating and saving a completed build will not redirect the page, but will simply display a success message
 
