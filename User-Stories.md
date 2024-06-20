@@ -25,4 +25,11 @@
     * When the damage calculator is complete, the damage and modifiers breakdown will also appear in this section
 
 * The small bar below the equipment and information components is the user bar
-    * The user bar is where you can login, logout, sign up, save your current build, load your saved builds (this button takes you to the "View Created Builds page" for build selection), export a build code for sharing, and calculate build damage/healing.
+    * The user bar is where you can do he following:
+        * login
+        * logout
+        * sign up
+        * save your current build
+        * load your saved builds (this button takes you to the "View Created Builds page" for build selection)
+        * export a build code for sharing
+        * calculate build damage/healing.
