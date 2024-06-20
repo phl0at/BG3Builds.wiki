@@ -23,7 +23,7 @@
     * This will allow a user to create a loadout of equipment
     * Items are all from the game Baldur's Gate 3 (Act I items only...for now)
 
-* The last section on the right is the information pane
+* The last section on the right is the information component
     * This will display things like ability modifiers and stat allocations while editing your build
     * When the damage calculator is complete, the damage and modifiers breakdown will also appear in this section
 
