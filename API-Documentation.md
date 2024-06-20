@@ -1034,6 +1034,7 @@ Deletes an existing build.
 Creates and returns a new build/class relationship.
 
 - Require Authentication: true
+- Require proper authorization: Build must belong to the current user
 - Request
 
   - Method: POST
