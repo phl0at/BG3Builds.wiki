@@ -6,6 +6,7 @@
 ## Create a Build Page
 
 * Continuing on past the landing page will display the Create a Build page
+
     * Users can login, sign up, or demo features with the demo account - the buttons for these actions will be along the bottom right in the user bar
     * If a user choses not to log in, they can still set up a build and fill in values, generate a build code for a completed build (feature not complete), and calculate damage based on a completed build's modifiers (feature not complete). However, they cannot save the build for future use unless they log in
 
