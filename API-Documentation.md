@@ -105,6 +105,18 @@ information.
           "charisma": 16,
           "plus_1": "Constitution",
           "plus_2": "Charisma",
+          "helmet": 1,
+          "cloak": 2,
+          "armor": 3,
+          "gloves": 4,
+          "boots": 5,
+          "amulet": 6,
+          "ring_1": 7,
+          "ring_2": 8,
+          "main_hand": 9,
+          "off_hand": 10,
+          "ranged_mh": 11,
+          "ranged_oh": null,
           "armor_class": 15,
           "classes": [
             {
