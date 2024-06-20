@@ -1029,6 +1029,106 @@ Deletes an existing build.
     }
     ```
 
+### Adding a Class to a Build
+
+Creates and returns a new build/class relationship.
+
+- Require Authentication: true
+- Request
+
+  - Method: POST
+  - URL: /api/class/:build_id
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "class_id": 1
+    }
+    ```
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "build_id": 1,
+      "class_id": 1
+    }
+    ```
+
+
+- Error Response: Body validation errors
+
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "errors": "Class ID is required"
+    }
+    ```
+
+- Error response: Couldn't find a Server with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "errors": "Build could not be found"
+    }
+    ```
+
+
+### Removing a Class from a Build
+
+Deletes an existing build/class relationship based on ID.
+
+- Require Authentication: true
+- Require proper authorization: Build must belong to the current user
+- Request
+
+  - Method: DELETE
+  - URL: /api/class/:bc_id
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Successfully deleted"
+    }
+    ```
+
+- Error response: Couldn't find a buildclass with the specified ID
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "errors": "Class could not be found"
+    }
+    ```
+
 ## COMMENTS
 
 ### Create a Comment
