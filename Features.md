@@ -28,7 +28,6 @@
   * A signed in user can favorite an existing build
   * A signed in user can delete a favorite of a build.
 
-### Subclasses, Spells, Cantrips, Permanent Effects, and Feats still to come...
 
 
 
