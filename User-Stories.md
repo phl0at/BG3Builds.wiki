@@ -1,7 +1,7 @@
 ## Landing page
 
-* When a user first accesses bg3builds, they will be greeted by the welcome page
-    * Click the Continue button to move forward
+* When a user first accesses bg3builds, they will be greeted by the Welcome Page
+    * Click the button on the right side of the screen to move forward
 
 
 ## Create a Build Page
