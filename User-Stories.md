@@ -1,56 +1,26 @@
-## Create a User
+## Landing page
 
-  * Unregistered users can create new accounts by clicking the Sign Up button.
-    * A username, email, and secure password are required for all user accounts.
-    * Successfully creating a user account will redirect to the New Build page.
+* When a user first accesses bg3builds, they will be greeted by the welcome page
+    * Click the Continue button to move forward
 
-## Log in
+## Create a Build Page
 
-  * If there is no currently signed-in user account, the Log In button will be displayed in the bottom-right corner.
-    * To log in, users must enter either their email along with the password for their account.
-    * Successfully signing in will redirect to the Build page.
+* Continuing on past the landing page, will display the Create a Build page
+    * Users can login, sign up, or demo features with the demo account - the buttons for these actions will be in the bottom right quadrant
+    * If a user choses not to log in, they can still set up a build and fill in values, generate a build code for a completed build (feature not complete), and calculate damage based on a completed build's modifiers (feature not complete). However, they cannot save the build for future use unless they log in
 
-## Builds
-  * A signed in user can view all builds they create.
-  * A signed in user can create new builds.
-  * A signed in user can update builds they create.
-    *  Successfully creating/updating a build will redirect to the build's Edit page.
-  * A signed in user can delete builds they create.
-    *  Successfully deleting a build will redirect to the All Builds page.
-  * A user who is not signed in can interact with the New Build page to plan a build, but cannot save the build or any of its related tables.
 
-## Abilities
-  * A signed in user can view the ability table for each build they create.
-  * A signed in user can create an ability table for each build.
-  * A signed in user can update the ability table for each build.
-  * A signed in user can delete/clear ability tables for each build.
-    *  Neither an ability table nor its build can be saved until the ability table has been filled out.
+## Navigating the Create a Build Page
 
-## Proficiencies
-  * A signed in user can view the proficiency table for each build they create.
-  * A signed in user can create a proficiency table for each build.
-  * A signed in user can update the proficiency table for each build.
-  * A signed in user can delete/clear proficiency tables for each build.
-    *  Neither a proficiency table nor its related build can be saved until the proficiency table has been filled out.
+* On the left is the navigation bar which will guide the user through the process of creating a build
+    * The item selected in the navigation bar will determine what the information is displayed in the build component immediately to the right
 
-## Characters
-  * A signed in user can view the character table for each build they create.
-  * A signed in user can create a character table for each build.
-  * A signed in user can update the character table for each build.
-  * A signed in user can delete/clear character tables for each build.
-    *  Neither a character table nor its related build can be saved until the character table has been filled out.
+* Just to the right of the build component is the equipment component. This will allow a user to create a loadout of equipment
+        * Items are all from the game Baldur's Gate 3 (Act I items only...for now)
 
-## Equipment
-  * A signed in user can view the equipment table for each build they create.
-  * A signed in user can create an equipment table for each build.
-  * A signed in user can update the equipment table for each build.
-  * A signed in user can delete/clear equipment tables for each build.
+* The last section on the right is the information pane
+    * This will display things like ability modifiers and stat allocations while editing your build
+    * When the damage calculator is complete, the damage and modifiers breakdown will also appear in this section
 
-## Classes
-  * A signed in user can view the classes for each build they create.
-  * A signed in user can add a new class to each build.
-    * Maximum 12 classes per build (5 maximum while in alpha phase 1)
-  * A signed in user can update/change the classes of each build.
-  * A signed in user can delete/clear classes from each build.
-
-## Subclasses, Spells, Cantrips, Permanent Effects, and Feats still to come...
+* The small bar below the equipment and information components is the user bar
+    * The user bar is where you can login, logout, sign up, save your current build, load your saved builds (this button takes you to the "View Created Builds page" for build selection), export a build code for sharing, and calculate build damage/healing.
