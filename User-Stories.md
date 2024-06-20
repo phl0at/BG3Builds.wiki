@@ -16,8 +16,9 @@
 * On the left is the navigation bar which will guide the user through the process of creating a build
     * The item selected in the navigation bar will determine what the information is displayed in the build component immediately to the right
 
-* Just to the right of the build component is the equipment component. This will allow a user to create a loadout of equipment
-        * Items are all from the game Baldur's Gate 3 (Act I items only...for now)
+* Just to the right of the build component is the equipment component
+    * This will allow a user to create a loadout of equipment
+    * Items are all from the game Baldur's Gate 3 (Act I items only...for now)
 
 * The last section on the right is the information pane
     * This will display things like ability modifiers and stat allocations while editing your build
