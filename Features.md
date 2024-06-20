@@ -65,4 +65,4 @@
 
 ## Damage (and eventually healing) numbers can be calculated and displayed
 
-  Calculation will take into account all of a build's modifiers from stats and equipment
+  * Calculation will take into account all of a build's modifiers from stats and equipment
