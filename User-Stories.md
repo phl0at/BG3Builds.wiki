@@ -33,6 +33,6 @@
         * logout
         * sign up
         * save your current build
-        * load your saved builds (this button takes you to the "View Created Builds page" for build selection)
+        * load your saved builds (this button takes you to the "View Created Builds page" for build selection - more on that later...)
         * export a build code for sharing
         * calculate build damage/healing.
