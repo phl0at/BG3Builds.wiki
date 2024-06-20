@@ -25,7 +25,7 @@
     * When the damage calculator is complete, the damage and modifiers breakdown will also appear in this section
 
 * The small bar below the equipment and information components is the user bar
-    * The user bar is where you can do he following:
+    * The user bar is where you can do the following:
         * login
         * logout
         * sign up
