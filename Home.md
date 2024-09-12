@@ -9,7 +9,7 @@ Squint your eyes and it almost looks like a spider!
 ## [User Stories ](https://github.com/phl0at/BG3Builds/wiki/User-Stories)
 A detailed list of how users can interact with the website and each feature
 
-## [API Docs](https://github.com/phl0at/BG3Builds/wiki/API-Docs)
+## [API Docs](https://github.com/phl0at/BG3Builds/wiki/API-Documentation)
 I hope your mouse's scroll wheel works...
 
 ## [Wireframe](https://github.com/phl0at/BG3Builds/wiki/Wireframe)
